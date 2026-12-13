@@ -1,5 +1,5 @@
 {
- "aktualizovano": "2026-12-13T09:25+01:00",
+ "aktualizovano": "2026-12-13T20:40+01:00",
  "kategorie": {
   "mladsi-zaci": {
    "nazev": "Mladší žáci",
@@ -58,6 +58,32 @@
     "radky": [
      [
       "1.",
+      "Orel Nové Město na Moravě",
+      "15",
+      "6",
+      "5",
+      "0",
+      "0",
+      "1",
+      "58",
+      "25",
+      ""
+     ],
+     [
+      "2.",
+      "Orel Brno-Řečkovice",
+      "12",
+      "4",
+      "4",
+      "0",
+      "0",
+      "0",
+      "53",
+      "13",
+      ""
+     ],
+     [
+      "3.",
       "FBO Orel Boskovice",
       "12",
       "4",
@@ -70,33 +96,20 @@
       ""
      ],
      [
-      "2.",
-      "Orel Nové Město na Moravě",
-      "9",
-      "4",
-      "3",
-      "0",
-      "0",
-      "1",
-      "45",
-      "18",
-      ""
-     ],
-     [
-      "3.",
-      "Orel Brno-Řečkovice",
-      "6",
-      "2",
-      "2",
-      "0",
-      "0",
-      "0",
-      "30",
-      "2",
-      ""
-     ],
-     [
       "4.",
+      "Orel Kuřim",
+      "5",
+      "6",
+      "1",
+      "1",
+      "0",
+      "4",
+      "27",
+      "51",
+      ""
+     ],
+     [
+      "5.",
       "TJ Sokol Adamov",
       "3",
       "4",
@@ -109,46 +122,33 @@
       ""
      ],
      [
-      "5.",
-      "Orel Kuřim",
-      "2",
-      "4",
-      "0",
-      "1",
-      "0",
-      "3",
-      "13",
-      "39",
-      ""
-     ],
-     [
       "6.",
       "Orel Bořitov",
       "1",
-      "2",
+      "4",
       "0",
       "0",
       "1",
-      "1",
-      "7",
-      "13",
+      "3",
+      "19",
+      "32",
       ""
      ],
      [
       "7.",
       "Orel Brno-Bohunice",
       "0",
-      "2",
+      "4",
       "0",
       "0",
       "0",
-      "2",
-      "6",
-      "20",
+      "4",
+      "15",
+      "42",
       ""
      ]
     ],
-    "nas": 4
+    "nas": 3
    },
    "odkaz_kalendar": "https://www.orelskafl.cz/web/index.php?r=site%2Fcalendar&f_category=3&f_division=3",
    "odkaz_tabulka": "https://www.orelskafl.cz/web/index.php?r=site%2Fseason-table&category_id=3&division_id=3"
