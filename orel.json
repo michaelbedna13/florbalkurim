@@ -1,5 +1,5 @@
 {
- "aktualizovano": "2026-12-12T21:21+01:00",
+ "aktualizovano": "2026-12-13T09:25+01:00",
  "kategorie": {
   "mladsi-zaci": {
    "nazev": "Mladší žáci",
@@ -156,15 +156,6 @@
   "dorostenci": {
    "nazev": "Dorostenci",
    "turnaje": [
-    {
-     "id": "857",
-     "datum": "2026-12-12",
-     "poradatel": "FBO Orel Boskovice",
-     "hala": "SH Svitávka",
-     "v_kurimi": false,
-     "poradame": false,
-     "odkaz": "https://www.orelskafl.cz/web/index.php?r=site%2Ftournamentdetail&id=857"
-    },
     {
      "id": "858",
      "datum": "2027-01-24",
